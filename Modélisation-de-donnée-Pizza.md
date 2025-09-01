@@ -1,19 +1,11 @@
 # Pizza
 
-## Post
+* `POST /api/pizzas`
 
-`POST /api/pizzas`
+* `GET /api/pizzas` `GET /api/pizzas/[id]`
 
-## Get
+* `PUT /api/pizzas/[id]`
 
-`GET /api/pizzas`
+* `PATCH /api/pizzas/[id]`
 
-`GET /api/pizzas/[id]`
-
-## Update
-
-`PUT /api/pizzas/[id]`
-
-## Delete
-
-`DELETE /api/pizzas/[id]`
+* `DELETE /api/pizzas/[id]`
